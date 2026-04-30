@@ -6,19 +6,33 @@ Useful tool to track location or mobile number, so this tool can be called osint
 New update :
 ```Version 2.2```
 
-### Instalation on Linux (deb)
+### Installation on Linux (deb)
 ```
 sudo apt-get install git
 sudo apt-get install python3
 ```
 
-### Instalation on Termux
+### Installation on Termux
 ```
 pkg install git
 pkg install python3
 ```
 
-### Usage Tool
+### Usage (this fork — GUI)
+
+```
+git clone https://github.com/DanderlionJer/GhostTrack-analysis.git
+cd GhostTrack-analysis
+pip install -r requirements.txt
+python main.py
+```
+
+Same app via launcher: `python GhostTR.py`.
+
+Upstream/original CLI menu version: [HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack) (`python3 GhostTR.py` after cloning that repo).
+
+### Usage (upstream repo — original menu UI)
+
 ```
 git clone https://github.com/HunxByts/GhostTrack.git
 cd GhostTrack
